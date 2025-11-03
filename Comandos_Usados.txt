@@ -1,0 +1,14 @@
+COMANDOS USADOS
+===============================================================================================================================================================
+COMANDO PARA CREAR EL PROYECTO MAVEN
+mvn archetype:generate -DgroupId=edu.escuelaing.tivpd.mvnwebapp -DartifactId=mi-primera-app -DarchetypeArtifactId=maven-archetypequickstart -DinteractiveMode=false
+
+LIMPIEZA, COMPILACIÓN E INSTALACIÓN EN EL REPOSITORIO LOCAL DE MAVEN (HABILITAR LAS DEPENDENCIAS)
+mvn clean install
+
+COMANDO PARA INICIAR LA APLICACIÓN SPRING-BOOT
+mvn spring-boot:run
+
+
+
+
